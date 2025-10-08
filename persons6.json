@@ -1,0 +1,13 @@
+{
+  "id" : "1",
+  "name" : "Alvito",
+  "hobbies" : [ "Gaming", "Movie", "Coding", "Sport", "Reading" ],
+  "address" : {
+    "street" : "Jl. Pinang 2",
+    "city" : "Bekasi",
+    "country" : "Indonesia"
+  },
+  "createdAt" : 1758795387169,
+  "updatedAt" : "2025-09-25 10:16:27",
+  "full_name" : "Muhammad Alvito Madisyahputra"
+}

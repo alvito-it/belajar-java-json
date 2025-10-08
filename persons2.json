@@ -1,0 +1,24 @@
+[
+  {
+    "ID": "1",
+    "Name": "Alvito",
+    "age": 22,
+    "hobbies": "Coding",
+    "address": {
+      "street": "Jl. Pinang 2",
+      "city": "Bekasi",
+      "country": "Indonesia"
+    }
+  },
+  {
+    "ID": "2",
+    "Name": "Eky",
+    "age": 25,
+    "hobbies": "Music",
+    "address": {
+      "street": "Jl. Pinang 2",
+      "city": "Bekasi",
+      "country": "Indonesia"
+    }
+  }
+]

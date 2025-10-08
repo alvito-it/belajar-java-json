@@ -1,0 +1,19 @@
+[ {
+  "id" : "1",
+  "name" : "Alvito",
+  "hobbies" : [ "Gaming", "Movie", "Coding", "Sport", "Reading" ],
+  "address" : {
+    "street" : "Jl. Pinang 2",
+    "city" : "Bekasi",
+    "country" : "Indonesia"
+  }
+}, {
+  "id" : "2",
+  "name" : "Eky",
+  "hobbies" : [ "Travelling", "Movie", "Content", "Sport", "Music" ],
+  "address" : {
+    "street" : "Jl. Pinang 2",
+    "city" : "Bekasi",
+    "country" : "Indonesia"
+  }
+} ]

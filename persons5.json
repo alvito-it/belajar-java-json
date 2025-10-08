@@ -1,0 +1,23 @@
+[ {
+  "id" : "1",
+  "name" : "Alvito",
+  "hobbies" : [ "Gaming", "Movie", "Coding", "Sport", "Reading" ],
+  "address" : {
+    "street" : "Jl. Pinang 2",
+    "city" : "Bekasi",
+    "country" : "Indonesia"
+  },
+  "createdAt" : "2025-09-25 16:57:50",
+  "updatedAt" : "2025-09-25 16:57:50"
+}, {
+  "id" : "2",
+  "name" : "Eky",
+  "hobbies" : [ "Travelling", "Movie", "Content", "Sport", "Music" ],
+  "address" : {
+    "street" : "Jl. Pinang 2",
+    "city" : "Bekasi",
+    "country" : "Indonesia"
+  },
+  "createdAt" : "2025-09-25 16:57:50",
+  "updatedAt" : "2025-09-25 16:57:50"
+} ]
